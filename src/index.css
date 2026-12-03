@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@layer com {
+    .page {
+        @apply bg-[#020618] w-full flex flex-col justify-center items-center pt-40;
+    }
+
+    .vault-acc {
+        @apply flex gap-3 text-[12px] font-semibold px-2 py-1 bg-[#16245666] text-[#8EC5FF] border-[#1C398E80] border-[3px] rounded-[20px];
+    }
+
+    .header {
+        @apply text-[#F1F5F9] text-[30px] font-black pt-5;
+    }
+
+    .par {
+        @apply text-[#90A1B9] font-normal text-center max-w-105 pt-3 pb-10;
+    }
+
+    .create {
+        @apply bg-[#0F172BF2] rounded-[15px] w-160 px-10 py-5 mb-15;
+    }
+
+    .vi {
+        @apply flex flex-col gap-3 w-full mt-5;
+    }
+
+    .put {
+        @apply flex gap-2 w-full items-center justify-between h-11.5 px-3 bg-[#1D293DCC] rounded-xl;
+    }
+
+    .bta {
+        @apply font-semibold text-[12px] text-[#CAD5E2];
+    }
+
+    .inp {
+        @apply bg-[#1D293DCC] text-[#90A1B9] font-semibold border-none min-w-0 w-full h-full flex-1;
+    }
+
+    .image {
+        @apply w-5 h-5;
+    }
+
+    .lin {
+        @apply underline text-[#CAD5E2] px-1;
+    }
+
+    .bte {
+        @apply flex items-center justify-center gap-2 font-semibold text-[18px] my-4 bg-white w-full py-4 rounded-[15px] text-[#0F172B];
+    }
+
+    .para {
+        @apply w-6 h-6;
+    }
+
+    .tst {
+        @apply pb-4 flex justify-center w-full text-[#62748E] text-[16px];
+    }
+
+    .bete {
+        @apply flex items-center justify-center gap-2 font-semibold text-[18px] my-4 bg-[#1D293D] w-full py-4 rounded-[15px] text-[white];
+    }
+
+
+}
